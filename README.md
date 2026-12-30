@@ -22,10 +22,13 @@ I'm a Computer Science undergraduate interested in building intelligent systems,
 
 **Interests:** Machine Learning, Deep Learning, NLP, Cybersecurity
 
-### Let's Connect
-- **GitHub:** [@nimish-codes-exe](https://github.com/nimish-codes-exe)
-- **Instagram:** [@__.nimish_](https://instagram.com/__.nimish_)
+Let's Connect
 
+GitHub: @nimish-codes-exe
+
+LinkedIn: Nilesh Kumar Mishra
+
+Email: nileshkrmish2006@gmail.com
 ---
 
 *Learning continuously. Building intentionally. Exploring intelligently.*
